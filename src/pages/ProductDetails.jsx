@@ -12,7 +12,7 @@ function ProductDetails() {
     useEffect(() => {
         async function fetchProduct() {
             try {
-                const response = await fetch("http://localhost:5000/api/products");
+                const response = await fetch("https://solarstore.onrender.com/api/products");
 
                 if (!response.ok) {
                     throw new Error("Failed to fetch product");
